@@ -23,4 +23,6 @@ jobs:
       - name: Install dependencies using lockfile
         run: npm ci
       - name: Build application
+        env:
+          MONGODB_URI: mongodb://127.0.0.1:27017/ci_placeholder
         run: npm run build
